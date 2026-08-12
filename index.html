@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Карпова Анастасия Сергеевна | Украшения ручной работы</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#faf8f6;
+    color:#292522;
+    line-height:1.6;
+}
+
+header{
+    background:#2d2926;
+    color:white;
+    padding:65px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:44px;
+    letter-spacing:2px;
+    margin-bottom:12px;
+}
+
+header p{
+    font-size:19px;
+    color:#e6ddd7;
+}
+
+nav{
+    background:white;
+    border-bottom:1px solid #e8e1dc;
+    padding:17px 10px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+nav a{
+    color:#514943;
+    text-decoration:none;
+    margin:0 14px;
+    font-size:15px;
+}
+
+nav a:hover{
+    color:#a16b4f;
+}
+
+.container{
+    max-width:1150px;
+    margin:auto;
+    padding:45px 20px;
+}
+
+section{
+    margin-bottom:60px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.section-title h2{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#777;
+}
+
+.about{
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    border:1px solid #eee6e0;
+    text-align:center;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    color:#5d5651;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.product{
+    background:white;
+    border:1px solid #e9e1dc;
+    border-radius:12px;
+    padding:25px;
+    transition:.2s;
+}
+
+.product:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 25px rgba(0,0,0,.07);
+}
+
+.product-number{
+    color:#a16b4f;
+    font-size:13px;
+    margin-bottom:8px;
+    text-transform:uppercase;
+}
+
+.product h3{
+    font-size:21px;
+    margin-bottom:8px;
+}
+
+.price{
+    font-size:25px;
+    font-weight:bold;
+    color:#a16b4f;
+    margin:10px 0 18px;
+}
+
+.product p{
+    font-size:14px;
+    color:#625b56;
+    margin-bottom:8px;
+}
+
+.product ul{
+    margin:10px 0 15px 20px;
+    color:#625b56;
+    font-size:14px;
+}
+
+.order{
+    display:inline-block;
+    margin-top:12px;
+    padding:10px 18px;
+    background:#2d2926;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-size:14px;
+}
+
+.order:hover{
+    background:#a16b4f;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.info{
+    background:white;
+    padding:28px;
+    border:1px solid #e9e1dc;
+    border-radius:12px;
+}
+
+.info h3{
+    margin-bottom:15px;
+    color:#a16b4f;
+}
+
+.info p{
+    margin-bottom:8px;
+    color:#5d5651;
+}
+
+.contacts{
+    background:#2d2926;
+    color:white;
+    padding:40px;
+    border-radius:12px;
+}
+
+.contacts h2{
+    margin-bottom:25px;
+}
+
+.contacts p{
+    margin:9px 0;
+    color:#e6ddd7;
+}
+
+.contacts strong{
+    color:white;
+}
+
+footer{
+    background:#1f1c1a;
+    color:#aaa;
+    text-align:center;
+    padding:30px 20px;
+    font-size:13px;
+}
+
+.footer-links{
+    margin-bottom:15px;
+}
+
+.footer-links a{
+    color:#ddd;
+    text-decoration:none;
+    margin:0 8px;
+}
+
+@media(max-width:600px){
+
+    header{
+        padding:45px 15px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    header p{
+        font-size:16px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:5px 7px;
+    }
+
+    .container{
+        padding:30px 15px;
+    }
+
+    .about,
+    .contacts{
+        padding:25px;
+    }
+
+    .section-title h2{
+        font-size:27px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HANDMADE</h1>
+    <p>Изделия и украшения ручной работы</p>
+</header>
+
+<nav>
+    <a href="#about">О магазине</a>
+    <a href="#catalog">Каталог</a>
+    <a href="#delivery">Доставка</a>
+    <a href="#return">Возврат</a>
+    <a href="#contacts">Контакты</a>
+</nav>
+
+<main class="container">
+
+<section id="about">
+
+    <div class="section-title">
+        <h2>О магазине</h2>
+        <p>Украшения, созданные вручную</p>
+    </div>
+
+    <div class="about">
+        <p>
+            Мы создаём изделия и украшения ручной работы.
+            Каждое изделие отличается вниманием к деталям,
+            аккуратным исполнением и индивидуальным дизайном.
+        </p>
+
+        <br>
+
+        <p>
+            В каталоге представлены серьги, кольца, браслеты,
+            подвески, колье и другие изделия ручной работы.
+        </p>
+    </div>
+
+</section>
+
+
+<section id="catalog">
+
+    <div class="section-title">
+        <h2>Каталог</h2>
+        <p>Изделия ручной работы</p>
+    </div>
+
+    <div class="products">
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №01</div>
+
+            <h3>Серьги «Минимал»</h3>
+
+            <div class="price">1 490 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Лаконичные серьги ручной работы
+                для повседневного образа.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: металл</li>
+                <li>Размер: 2 см</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                пара серёг.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №02</div>
+
+            <h3>Кольцо «Classic»</h3>
+
+            <div class="price">1 890 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Универсальное кольцо ручной работы
+                в минималистичном стиле.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: ювелирный сплав</li>
+                <li>Размеры: 16–19</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                1 кольцо.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №03</div>
+
+            <h3>Браслет «Line»</h3>
+
+            <div class="price">2 190 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Аккуратный браслет ручной работы
+                для повседневной носки.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: металл</li>
+                <li>Регулируемый размер</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                1 браслет.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №04</div>
+
+            <h3>Подвеска «Moon»</h3>
+
+            <div class="price">2 390 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Оригинальная подвеска ручной работы.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: металл</li>
+                <li>Длина цепочки: 45 см</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                подвеска и цепочка.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №05</div>
+
+            <h3>Колье «Aura»</h3>
+
+            <div class="price">2 790 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Женственное колье ручной работы.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: ювелирный сплав</li>
+                <li>Длина: 45–50 см</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                1 колье.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №06</div>
+
+            <h3>Серьги «Pearl»</h3>
+
+            <div class="price">2 490 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Серьги с декоративным элементом
+                ручной работы.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: металл</li>
+                <li>Декоративный элемент</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                пара серёг.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №07</div>
+
+            <h3>Браслет «Gold Line»</h3>
+
+            <div class="price">2 690 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Элегантный браслет ручной работы.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: ювелирный сплав</li>
+                <li>Регулируемый размер</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                1 браслет.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №08</div>
+
+            <h3>Кольцо «Aura»</h3>
+
+            <div class="price">1 990 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Универсальное украшение ручной работы.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: ювелирный сплав</li>
+                <li>Размеры: 16–19</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                1 кольцо.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №09</div>
+
+            <h3>Подвеска «Star»</h3>
+
+            <div class="price">2 290 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Нежная подвеска ручной работы.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: металл</li>
+                <li>Длина цепочки: 45 см</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                подвеска и цепочка.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="product-number">Изделие №10</div>
+
+            <h3>Комплект «Daily»</h3>
+
+            <div class="price">3 490 ₽</div>
+
+            <p>
+                <strong>Описание:</strong>
+                Комплект украшений ручной работы
+                для создания завершённого образа.
+            </p>
+
+            <p><strong>Характеристики:</strong></p>
+
+            <ul>
+                <li>Материал: ювелирный сплав</li>
+                <li>Универсальный дизайн</li>
+                <li>Ручная работа</li>
+            </ul>
+
+            <p>
+                <strong>Комплектация:</strong>
+                серьги и подвеска.
+            </p>
+
+            <p>
+                <strong>Гарантия:</strong>
+                14 дней.
+            </p>
+
+            <a class="order" href="tel:+79996911973">
+                Заказать
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="delivery">
+
+    <div class="section-title">
+        <h2>Доставка и оплата</h2>
+    </div>
+
+    <div class="info-grid">
+
+        <div class="info">
+            <h3>Оплата</h3>
+
+            <p>
+                Оплата заказа производится банковской картой
+                после оформления заказа.
+            </p>
+
+            <p>
+                Все расчёты производятся в российских рублях.
+            </p>
+        </div>
+
+        <div class="info">
+            <h3>Доставка</h3>
+
+            <p>
+                Доставка осуществляется по Ростову-на-Дону
+                и в другие регионы Российской Федерации.
+            </p>
+
+            <p>
+                Срок и стоимость доставки согласовываются
+                с покупателем при оформлении заказа.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="return">
+
+    <div class="section-title">
+        <h2>Возврат товара</h2>
+    </div>
+
+    <div class="info">
+
+        <p>
+            Возврат и обмен товаров осуществляется
+            в соответствии с законодательством Российской Федерации
+            о защите прав потребителей.
+        </p>
+
+        <p>
+            Товар надлежащего качества может быть возвращён
+            при сохранении его товарного вида, потребительских свойств
+            и документов, подтверждающих покупку.
+        </p>
+
+        <p>
+            Для оформления возврата необходимо связаться
+            с продавцом по телефону.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section>
+
+    <div class="section-title">
+        <h2>Политика конфиденциальности</h2>
+    </div>
+
+    <div class="info">
+
+        <p>
+            Персональные данные покупателей используются
+            исключительно для оформления заказов, связи с покупателем,
+            доставки товаров и исполнения обязательств продавца.
+        </p>
+
+        <p>
+            Данные не используются для целей, не связанных
+            с исполнением заказа, без соответствующего согласия.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section>
+
+    <div class="section-title">
+        <h2>Пользовательское соглашение</h2>
+    </div>
+
+    <div class="info">
+
+        <p>
+            Используя данный сайт, пользователь принимает условия
+            оформления заказов и подтверждает достоверность
+            предоставляемой им информации.
+        </p>
+
+        <p>
+            Информация о товарах, ценах, характеристиках,
+            доставке и возврате размещается для ознакомления
+            покупателей перед оформлением заказа.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section id="contacts">
+
+    <div class="contacts">
+
+        <h2>Контактная информация</h2>
+
+        <p>
+            <strong>ИП Карпова Анастасия Сергеевна</strong>
+        </p>
+
+        <p>
+            <strong>ИНН:</strong>
+            613703359899
+        </p>
+
+        <p>
+            <strong>ОГРН:</strong>
+            326619600181193
+        </p>
+
+        <p>
+            <strong>Адрес:</strong>
+            г. Ростов-на-Дону,
+            Доломановский, 124с1, кв. 194
+        </p>
+
+        <p>
+            <strong>Телефон:</strong>
+            +7 (999) 691-19-73
+        </p>
+
+        <p>
+            <strong>Режим работы:</strong>
+            6/1, с 09:00 до 18:00
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-links">
+
+        <a href="#catalog">Каталог</a>
+        <a href="#delivery">Доставка и оплата</a>
+        <a href="#return">Возврат</a>
+        <a href="#contacts">Контакты</a>
+
+    </div>
+
+    <p>
+        © 2026. ИП Карпова Анастасия Сергеевна.
+    </p>
+
+    <p>
+        ИНН 613703359899 · ОГРН 326619600181193
+    </p>
+
+</footer>
+
+</body>
+</html>
